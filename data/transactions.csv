@@ -1,0 +1,4 @@
+amount,merchant,channel,is_fraud
+100,ABC,web,0
+950,XYZ,mobile,1
+50,LMN,web,0
